@@ -1,9 +1,9 @@
-gbm-msm-backend (1.2.12-0qli1~) UNRELEASED; urgency=medium
+gbm-msm-backend (1.2.12-0qli1) forky; urgency=medium
 
   [ GitHub Service Bot ]
   * New upstream release
 
- -- GitHub Service Bot <githubservice@qti.qualcomm.com>  Tue, 01 Dec 2026 06:45:35 +0000
+ -- Debusine Action Bot <noreply@bot.invalid>  Tue, 01 Dec 2026 14:09:04 +0000
 
 gbm-msm-backend (1.2.11-0qli1) forky; urgency=medium
 
