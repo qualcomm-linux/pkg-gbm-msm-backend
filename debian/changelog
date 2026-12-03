@@ -24,12 +24,6 @@ libgbm-msm (1.2.6-2) resolute; urgency=medium
 
  -- Abhijith Desai <abdesai@qti.qualcomm.com>  Mon, 08 Jun 2026 10:26:35 +0530
 
-libgbm-msm (1.2.6-2~) UNRELEASED; urgency=medium
-
-  * WIP — update changelog before next release
-
- -- ABHIJITH DESAI <quic_abdesai@quicinc.com>  Wed, 03 Jun 2026 11:28:35 +0000
-
 libgbm-msm (1.2.6-1) resolute; urgency=medium
 
   * New upstream release
